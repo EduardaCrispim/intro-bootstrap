@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #fff5f7;
+
+    font-family: 'Poppins', sans-serif;
+
+    color: #5a3025;
+}
+
+
+/* Título */
+
+.titulo {
+    text-align: center;
+
+    padding-top: 60px;
+}
+
+
+.titulo h1 {
+    font-family: 'Pacifico', cursive;
+
+    font-size: 60px;
+
+    color: #6b382b;
+}
+
+
+/* Menu */
+
+nav {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 40px;
+
+    margin-top: 35px;
+
+    padding: 20px;
+}
+
+
+nav a {
+    text-decoration: none;
+
+    color: #6b382b;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    padding: 10px 20px;
+
+    border-radius: 25px;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    background-color: #f3b6c8;
+
+    color: white;
+}
