@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doces Nacionais | Minha Doceria</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff8f2;
+            color: #4a2c2a;
+        }
+
+        .titulo {
+            font-family: 'Pacifico', cursive;
+            color: #8b3e4f;
+        }
+
+        .subtitulo {
+            color: #8a6a63;
+        }
+
+        .card-doce {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            background-color: #ffffff;
+            box-shadow: 0 8px 25px rgba(91, 48, 42, 0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+
+        .card-doce:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(91, 48, 42, 0.20);
+        }
+
+        .card-doce img {
+            height: 220px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-title {
+            color: #7d3545;
+            font-weight: 600;
+        }
+
+        .preco {
+            color: #b45f70;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .btn-pedir {
+            background-color: #8b3e4f;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 10px 22px;
+            transition: 0.3s;
+        }
+
+        .btn-pedir:hover {
+            background-color: #6e2d3d;
+            color: white;
+        }
+
+        .linha-decorativa {
+            width: 80px;
+            height: 4px;
+            background-color: #d99aaa;
+            border-radius: 10px;
+            margin: 15px auto 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="doces-nacionais" class="py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h1 class="titulo display-4">
+                    Doces Nacionais
+                </h1>
+
+                <p class="subtitulo fs-5 mt-3">
+                    Sabores brasileiros preparados com carinho para adoçar
+                    seus melhores momentos.
+                </p>
+
+                <div class="linha-decorativa"></div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card card-doce">
+
+                        <img
+                            src="https://www.mrsjoneskitchen.com/wp-content/uploads/2022/08/Brigadeiro-recipe.jpg"
+                            alt="Brigadeiro gourmet"
+                        >
+
+                        <div class="card-body text-center d-flex flex-column">
+
+                            <h3 class="card-title h5">
+                                Brigadeiro Gourmet
+                            </h3>
+
+                            <p class="card-text text-muted">
+                                Brigadeiro cremoso preparado com chocolate
+                                de alta qualidade e finalizado com muito
+                                carinho.
+                            </p>
+
+                            <div class="mt-auto">
+                                <p class="preco">
+                                    R$ 5,00
+                                </p>
+
+                                <a href="#" class="btn btn-pedir">
+                                    Pedir
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card card-doce">
+
+                        <img
+                            src="https://www.receiteria.com.br/wp-content/uploads/receitas-de-pudim-de-leite-condensado-simples-5.jpg"
+                            alt="Pudim de leite condensado"
+                        >
+
+                        <div class="card-body text-center d-flex flex-column">
+
+                            <h3 class="card-title h5">
+                                Pudim de Leite Condensado
+                            </h3>
+
+                            <p class="card-text text-muted">
+                                Pudim tradicional, macio e cremoso,
+                                coberto com uma deliciosa calda
+                                de caramelo.
+                            </p>
+
+                            <div class="mt-auto">
+                                <p class="preco">
+                                    R$ 12,00
+                                </p>
+
+                                <a href="#" class="btn btn-pedir">
+                                    Pedir
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card card-doce">
+
+                        <img
+                            src="https://img.magnific.com/premium-photo/brazilian-quindim-is-sweet-made-from-egg-yolk-sugar-grated-coconut-corresponds-portuguese-recipe-known-as-brisadolis-using-grated-coconut-almond_72932-4830.jpg"
+                            alt="Quindim"
+                        >
+
+                        <div class="card-body text-center d-flex flex-column">
+
+                            <h3 class="card-title h5">
+                                Quindim
+                            </h3>
+
+                            <p class="card-text text-muted">
+                                Doce brasileiro à base de gemas,
+                                açúcar e coco, com textura delicada
+                                e sabor irresistível.
+                            </p>
+
+                            <div class="mt-auto">
+                                <p class="preco">
+                                    R$ 7,00
+                                </p>
+
+                                <a href="#" class="btn btn-pedir">
+                                    Pedir
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card card-doce">
+
+                        <img
+                            src="https://alchetron.com/cdn/bolo-de-rolo-dea84237-ee4d-4136-8ace-0a1abf809d8-resize-750.jpeg"
+                            alt="Bolo de rolo"
+                        >
+
+                        <div class="card-body text-center d-flex flex-column">
+
+                            <h3 class="card-title h5">
+                                Bolo de Rolo
+                            </h3>
+
+                            <p class="card-text text-muted">
+                                Finas camadas de bolo enroladas com
+                                um delicioso recheio de goiabada,
+                                inspirado na tradição pernambucana.
+                            </p>
+
+                            <div class="mt-auto">
+                                <p class="preco">
+                                    R$ 10,00
+                                </p>
+
+                                <a href="#" class="btn btn-pedir">
+                                    Pedir
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>
